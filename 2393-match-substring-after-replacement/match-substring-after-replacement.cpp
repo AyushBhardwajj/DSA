@@ -6,7 +6,7 @@ public:
 
         if(n<m)return false;
 
-        unordered_map<char,set<char>> mp;
+        unordered_map<char,unordered_set<char>> mp;
 
         for(int i=0;i<mappings.size();i++){
             mp[mappings[i][0]].insert(mappings[i][1]);
